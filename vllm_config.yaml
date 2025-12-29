@@ -1,0 +1,23 @@
+model: "/mnt/Qwen3-1.7B"
+
+tensor_parallel_size: 1
+gpu_memory_utilization: 0.92
+swap_space: 4
+
+max_model_len: 32768
+max-num-seqs: 256
+max-num-batched-tokens: 64000
+block_size: 16
+seed: 42
+
+max_parallel_loading_workers: 2
+enforce_eager: false
+enable_prefix_caching: true
+
+disable-log-stats: True
+disable-log-requests: True
+
+host: "0.0.0.0"
+port: 9314
+served_model_name: "Qwen3-1.7B"
+#uds:
